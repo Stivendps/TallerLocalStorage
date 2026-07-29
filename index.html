@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main class="contenedor">
+        <header>
+            <h1 class="titulo">Registro de gastos personales</h1>
+        </header>
+        <section class="formulario">
+            <h2>Agregar gasto</h2>
+            <div class="input">
+                <label for="Informacion">
+                    Informacion:
+                </label>
+                <input type="text" id="Informacion" >
+            </div>
+            <div class="input">
+                <label for="Valor"></label>
+                <input type="number" id="valor">
+            </div>
+            <div class="input">
+                <label for="Categoria">
+                    Categoria
+                </label>
+                <select id="Categoria">
+                    <option>comida</option>
+                    <option>transporte</option>
+                    <option>entrenamiento</option>
+                    <option>servicios</option>
+                    <option>otros</option>
+                </select>
+            </div>
+            <button id="BAgregar">agregar gasto</button>
+        </section>
+        <section class="detalle">
+            <div class="totaldetalle">
+                <h3>Total del dia</h3>
+                <p id="totalDia"></p>
+            </div>
+            <div class="totaldetalle">
+                <h3>Total del mes</h3>
+                <p id="totalMes"></p>
+            </div>
+        </section>
+        <section class="Categorias">
+            <h2>gastos por categoria</h2>
+            <div id="totalCategoria"></div>
+        </section>
+        <section class="listado">
+            <h2>lista de gastos:</h2>
+            <div id="listaGastos">
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
